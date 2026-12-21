@@ -1,0 +1,17 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Kent Business College//Open Day//EN
+BEGIN:VEVENT
+UID:20270122-pcp-openday@kentbusinesscollege.com
+DTSTAMP:20261217T140000Z
+DTSTART:20270122T140000Z
+DTEND:20270122T160000Z
+SUMMARY:KBC Open Day 2027 – Project Controls & Management
+LOCATION:Thomas Conference Room\, third floor\, Maidstone Innovation
+  Centre\, Gidds Pond Way\, Weavering\, Maidstone\, ME14 5FY
+DESCRIPTION:Registration at 14:00. Project Controls Professional Lev
+ el 6 at 14:30. Optional consultations and employer meetings from 16:
+ 00 to 17:00.
+URL:https://kent-project-controls.kent-busines-1517.chatgpt.site
+END:VEVENT
+END:VCALENDAR
